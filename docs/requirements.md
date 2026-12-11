@@ -1,0 +1,11 @@
+# Requirements
+- TEL-01: Discover supported OBD PIDs and record timestamped RPM, speed and available engine signals; represent missing data explicitly.
+- TEL-02: Record and replay sessions with consistent units and freshness metadata.
+- DIA-01: Summarize cold-start and warm-idle trends, fuel trims and available diagnostic codes without claiming definitive diagnosis.
+- COACH-01: Detect candidate shift events from synchronized signals; report uncertainty and do not infer clutch engagement from video alone.
+- CAM-01: Validate UVC capture and timestamp alignment with telemetry.
+- CP-01: Validate adapter compatibility and rendering independently before integration.
+- ADAS-01: Evaluate camera calibration, model licensing, latency and accuracy offline before any advisory road testing.
+- SAFE-01: No vehicle actuation, DTC clearing or arbitrary CAN transmission; stale data must suppress dependent warnings.
+- PRIV-01: Local storage by default; no personal recordings or credentials in Git.
+- TEST-01: Unit tests for parsers, replay, missing data and disconnect behavior. Measure actual sampling rate and latency before setting performance claims.
