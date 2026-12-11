@@ -1,0 +1,15 @@
+local.properties
+.gradle/
+.idea/
+**/build/
+*.iml
+*.jks
+*.keystore
+.env
+.env.*
+!.env.example
+datasets/raw/
+recordings/
+*.mp4
+*.sqlite
+*.db
